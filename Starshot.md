@@ -1,10 +1,8 @@
 [![About Drupal Starshot](/devpanel/starshot/raw/main/starshot.png)](https://www.drupal.org/about/starshot)
 
-# Starshot
-
 Starshot is an initiative to release Drupal CMS, a fast-moving open source product that will enable site builders without Drupal experience to easily create a new Drupal site and extend it with pre-packaged recipes, all using their browser.
 
-## Try Drupal CMS on Drupal Forge.
+# Try Drupal CMS on Drupal Forge.
 
 Drupal Forge provides an instant online demo with Drupal CMS Express Launch.
 
@@ -19,7 +17,7 @@ Drupal Forge provides an instant online demo with Drupal CMS Express Launch.
 </div>
 
 
-## Try Drupal CMS on your own computer
+# Try Drupal CMS on your own computer
 
 You can download Drupal CMS to your computer with [Git](https://git-scm.com) and launch it with [DDEV](https://ddev.com).
 
